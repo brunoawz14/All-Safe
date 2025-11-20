@@ -1,298 +1,292 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
-    />
-    <link rel="stylesheet" href="style.css" />
-    <title>All Safe</title>
 
-    <style>
-      body,
-      h1,
-      h2,
-      h3,
-      h4,
-      h5,
-      h6 {
-        font-family: "Montserrat", sans-serif;
-      }
-      .w3-row-padding img {
-        margin-bottom: 12px;
-      }
-    </style>
-  </head>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <title>All Safe</title>
 
-  <body class="w3-white">
-    <!-- SIDEBAR -->
+  <style>
+    body,h1,h2,h3,h4,h5,h6 {
+      font-family: "Montserrat", sans-serif;
+    }
+    .w3-row-padding img {
+      margin-bottom: 12px;
+    }
+    @media only screen and (max-width: 600px) {
+      #main {
+        margin-left: 0
+      }
+    }
+  </style>
+</head>
+
+<body class="w3-white">
+  <!-- SIDEBAR -->
+  <nav class="w3-sidebar w3-bar-block w3-center w3-hide-small">
     <nav class="w3-sidebar w3-bar-block w3-blue w3-center" style="width: 140px">
-      <a
-        href="#home"
-        class="w3-bar-item w3-button w3-padding-large w3-text-white"
-      >
+
+      <a href="#home" class="w3-bar-item w3-button w3-padding-large w3-text-white">
         <i class="fa fa-home w3-xxlarge"></i>
         <p>HOME</p>
       </a>
 
-      <a
-        href="#sobre"
-        class="w3-bar-item w3-button w3-padding-large w3-text-white"
-      >
+      <a href="#sobre" class="w3-bar-item w3-button w3-padding-large w3-text-white">
         <i class="fa-solid fa-info w3-xxlarge"></i>
         <p>SOBRE</p>
       </a>
 
-      <a
-        href="#servicos"
-        class="w3-bar-item w3-button w3-padding-large w3-text-white"
-      >
+      <a href="#servicos" class="w3-bar-item w3-button w3-padding-large w3-text-white">
         <i class="fa-solid fa-briefcase w3-xxlarge"></i>
         <p>SERVIÇOS</p>
       </a>
 
-      <a
-        href="#faq"
-        class="w3-bar-item w3-button w3-padding-large w3-text-white"
-      >
+      <a href="#faq" class="w3-bar-item w3-button w3-padding-large w3-text-white">
         <i class="fa-regular fa-handshake w3-xxlarge"></i>
         <p>FAQ</p>
       </a>
 
-      <a
-        href="#parceria"
-        class="w3-bar-item w3-button w3-padding-large w3-text-white"
-      >
+      <a href="#parceria" class="w3-bar-item w3-button w3-padding-large w3-text-white">
         <i class="fa-regular fa-handshake w3-xxlarge"></i>
         <p>PARCERIA</p>
       </a>
 
-      <a
-        href="#contato"
-        class="w3-bar-item w3-button w3-padding-large w3-text-white"
-      >
+      <a href="#contato" class="w3-bar-item w3-button w3-padding-large w3-text-white">
         <i class="fa-solid fa-envelope w3-xxlarge"></i>
         <p>CONTATO</p>
       </a>
     </nav>
+  </nav>
 
-    <!-- CONTEÚDO PRINCIPAL -->
-    <div class="w3-padding-large" id="main">
-      <!-- HOME -->
-      <header class="w3-container w3-center" id="home">
-        <img
-          id="logo01"
-          src="img/LOGO-removebg-preview.png"
-          alt="Tudo Seguro"
-        />
-        <h1 id="Slogan">Proteção que você pode confiar.</h1>
-      </header>
+  <!-- CONTEÚDO PRINCIPAL -->
+  <div class="w3-padding-large" id="main">
+    <!-- HOME -->
+    <header class="w3-container w3-center" id="home">
+      <img id="logo01" src="img/LOGO-removebg-preview.png" alt="Tudo Seguro" />
+      <h1 id="Slogan">Proteção que você pode confiar.</h1>
+    </header>
 
-      <!-- SOBRE -->
-      <section class="w3-content w3-padding-64 w3-xxlarge" id="sobre">
-        <h2 class="w3-text-cyan">🏛️ Sobre a Empresa</h2>
-        <hr style="width: 250px" class="w3-opacity" />
+    <!-- SOBRE -->
+    <section class="w3-content w3-padding-64 w3-xxlarge" id="sobre">
+      <h2 class="w3-text-cyan">🏛️ Sobre a Empresa</h2>
+      <hr style="width: 250px" class="w3-opacity" />
 
-        <ul>
-          <li id="text1" class="w3-padding-16 w3-xlarge">
-            A <strong>All Safe Cyber Security</strong> é uma empresa
-            especializada em soluções de segurança digital, dedicada a proteger
-            dados, sistemas e pessoas. <br />
-            Atuamos com tecnologia de ponta, equipe qualificada e foco total em
-            confiança e resultados. <br />
-            Nosso compromisso é garantir a tranquilidade digital dos nossos
-            clientes, prevenindo ameaças e fortalecendo defesas contra ataques
-            cibernéticos.
-          </li>
-        </ul>
-      </section>
-      <br />
-      <br />
-      <br />
-      <br />
-      <br />
-      <br />
+      <ul>
+        <li id="text1" class="w3-padding-16 w3-xlarge">
+          A <strong>All Safe Cyber Security</strong> é uma empresa
+          especializada em soluções de segurança digital, dedicada a proteger
+          dados, sistemas e pessoas. <br />
+          Atuamos com tecnologia de ponta, equipe qualificada e foco total em
+          confiança e resultados. <br />
+          Nosso compromisso é garantir a tranquilidade digital dos nossos
+          clientes, prevenindo ameaças e fortalecendo defesas contra ataques
+          cibernéticos.
+        </li>
+      </ul>
+    </section>
+    <br><br><br><br><br><br>
 
-      <!-- SERVIÇOS -->
-      <section class="w3-content w3-padding-64 w3-xxlarge" id="servicos">
-        <h2 class="w3-text-cyan">💼 Serviços</h2>
-        <hr style="width: 250px" class="w3-opacity" />
+    <!-- SERVIÇOS -->
+    <div class="w3-content  w3-xxlarge" id="servicos">
+      <h2 class="w3-text-cyan">💼 Serviços</h2>
+      <hr style="width: 250px" class="w3-opacity" />
+       <!--imagens que iram aparecer-->
+      <div class="w3-center"></div>
+      <div class="w3-content w3-display-container w3-center">
+        <img class="slides" src="img/_️-Proteção-e-Monitoramento.webp" style="width: 100%">
+        <img class="slides" src="img/Testes-e-Auditorias.webp" style="width: 100%">
+        <img class="slides" src="img/Proteção-de-Dados-e-Conformidade.webp" style="width: 100%">
+        <img class="slides" src="img/imagem-1.webp" style="width: 100%">
+        <img class="slides" src="img/Segurança-em-Nuvem.webp" style="width: 100%">
+        <img class="slides" src="img/Treinamentos-e-Consultorias.webp" style="width: 100%">
+        <img class="slides" src="img/Automatização-e-Ferramentas.webp" style="width: 100%">
 
-        <ul>
-          <li id="text1" class="w3-padding-16 w3-xlarge">
-            Oferecemos soluções completas de segurança digital, incluindo
-            análise de vulnerabilidades, monitoramento contínuo, firewall
-            avançado, detecção de intrusões e consultoria especializada.<br />
-            <br />
-            <br />
-            <br />
-
-            🛡️ Proteção e Monitoramento<br />
-
-            🧪 Testes e Auditorias <br />
-
-            🔐 Proteção de Dados e Conformidade<br />
-
-            ⚙️ Infraestrutura e Segurança em Rede<br />
-
-            ☁️ Segurança em Nuvem<br />
-
-            👨‍🏫 Treinamentos e Consultorias<br />
-
-            🤖 Automatização e Ferramentas<br />
-          </li>
-        </ul>
-      </section>
-
-      <!-- TECNOLOGIA -->
-      <section class="w3-content w3-padding-64 w3-xxlarge" id="faq">
-        <h2 class="w3-text-cyan">❓ FAQ – Perguntas Frequentes</h2>
-        <hr style="width: 250px" class="w3-opacity" />
-
-        <ul>
-          <li id="text1" class="w3-padding-16 w3-large">
-            <h2>🔒 1. O que é cibersegurança?</h2>
-            <br />
-            Cibersegurança é o conjunto de práticas e tecnologias usadas para
-            proteger sistemas, dados e redes contra ataques, invasões e
-            vazamentos de informações. <br />
-            <br />
-            <h2>🛡️ 2. Por que minha empresa precisa de cibersegurança?</h2>
-            <br />
-            Empresas lidam com dados sensíveis todos os dias. Sem proteção, você
-            pode sofrer prejuízos financeiros, perda de clientes, ataques
-            hackers e até processos por vazamento de informações.<br />
-            <br />
-            <h2>📊 3. Quais serviços vocês oferecem?</h2>
-            <br />
-            Trabalhamos com proteção 24/7, testes de invasão (pentest),
-            segurança em nuvem, auditorias, consultoria LGPD, firewall, VPN,
-            treinamentos e muito mais.<br />
-            <br />
-            <h2>🕵️ 4. O que é um Pentest?</h2>
-            <br />
-            É um teste de invasão autorizado que simula ataques reais para
-            descobrir falhas de segurança antes que hackers as encontrem. <br />
-            <br />
-            <h2>☁️ 5. Vocês protegem ambientes em nuvem como AWS e Azure?</h2>
-            <br />
-            Sim! Configuramos, monitoramos e fortalecemos ambientes em nuvem,
-            garantindo segurança total para seus dados. <br />
-            <br />
-          </li>
-        </ul>
-      </section>
-      <br />
-      <br />
-      <br />
-      <br />
-      <br />
-      <br />
-
-      <!-- PARCERIA -->
-      <section class="w3-content w3-padding-64 w3-xxlarge" id="parceria">
-        <h2 class="w3-text-cyan">🤝 Parcerias</h2>
-        <hr style="width: 250px" class="w3-opacity" />
-
-        <ul>
-          <li id="text1" class="w3-padding-16 w3-xlarge">
-            Estabelecemos parcerias estratégicas com líderes globais de
-            tecnologia para entregar soluções seguras, inovadoras e sob medida
-            para cada cliente. Trabalhando ao lado de empresas como Amazon,
-            Microsoft e Palo Alto Networks, ampliamos nossa capacidade de
-            oferecer infraestrutura moderna, produtividade elevada e proteção
-            avançada.<br />
-            <br />
-
-            Essas alianças fortalecem nossos projetos e garantem que cada
-            solução esteja alinhada às melhores práticas e às tecnologias mais
-            atuais do mercado.
-          </li>
-        </ul>
-
-        <div class="w3-row-padding w3-padding-32">
-          <div class="w3-third">
-            <img src="img/Amazon.png" class="w3-image" />
-          </div>
-
-          <div class="w3-third">
-            <img src="img/Microsoft.png" class="w3-image" />
-          </div>
-
-          <div class="w3-third">
-            <img src="img/Pallo alto.png" class="w3-image" style="width: 70%" />
-          </div>
-        </div>
-      </section>
-
-      <!-- CONTATO -->
-      <section class="w3-content w3-padding-64 w3-xxlarge" id="contato">
-        <h2 class="w3-text-cyan">📞 Contato</h2>
-        <hr style="width: 250px" class="w3-opacity" />
-
-        <ul>
-          <li id="text2" class="w3-padding-16 w3-xlarge">
-            Entre em contato com nossa equipe: <br /><br />
-            ✉️ <strong>Email</strong>: allsafe@gmail.com <br />
-            📞 <strong>Telefone</strong>: (99) 9999-9999
-          </li>
-        </ul>
-
-        <form>
-          <p>
-            <input
-              class="w3-input w3-padding-16"
-              type="text"
-              placeholder="Nome"
-              required
-              name="Nome"
-            />
-          </p>
-
-          <p>
-            <input
-              class="w3-input w3-padding-16"
-              type="email"
-              placeholder="Email"
-              required
-              name="Email"
-            />
-          </p>
-
-          <p>
-            <input
-              class="w3-input w3-padding-16"
-              type="text"
-              placeholder="Assunto"
-              required
-              name="Assunto"
-            />
-          </p>
-
-          <p>
-            <textarea
-              class="w3-input w3-padding-1"
-              placeholder="Mensagem"
-              required
-              name="Mensagem"
-            ></textarea>
-          </p>
-
-          <p>
-            <button class="w3-button w3-light-grey" type="submit">
-              <i class="fa fa-paper-plane"></i> Enviar Mensagem
-            </button>
-          </p>
-        </form>
-      </section>
+        <div id="textoSlide" class="w3-xlarge w3-margin-top w3-text-cyan"></div>
+      <!--botão para muda a imagem -->
+        <button class="w3-button w3-black w3-display-left" onclick="plusDivs(-1)">&#10094;</button>
+        <button class="w3-button w3-black w3-display-right" onclick="plusDivs(1)">&#10095;</button>
+      </div>
     </div>
-  </body>
+    <!-- JavaScript-->
+    <script>
+      var slideIndex = 1;
+
+      // Textos que irão aparecer junto com cada imagem
+      var textos = [
+        "🛡️ Proteção e Monitoramento — Monitoramos sua empresa 24h por dia.",
+        "🔍 Testes e Auditorias — Identificamos vulnerabilidades antes dos hackers.",
+        "📁 Proteção de Dados e Conformidade — Garantimos LGPD e segurança avançada.",
+        "⚙️ Infraestrutura e Segurança em Rede — Construção e proteção de redes corporativas de alto desempenho.",
+         "☁️ Segurança em Nuvem — Seu negócio protegido na nuvem.",
+         "🎓 Treinamentos e Consultorias — Capacitação para sua equipe.",
+        "⚙️ Automatização e Ferramentas — Soluções automáticas para sua empresa.",
+       
+      ];
+
+      showDivs(slideIndex);
+
+      function plusDivs(n) {
+        showDivs(slideIndex += n);
+      }
+
+      function showDivs(n) {
+        var i;
+        var x = document.getElementsByClassName("slides");
+
+        if (n > x.length) { slideIndex = 1 }
+        if (n < 1) { slideIndex = x.length }
+
+        for (i = 0; i < x.length; i++) {
+          x[i].style.display = "none";
+        }
+
+        // Mostra imagem correta
+        x[slideIndex - 1].style.display = "block";
+
+        // Mostra o texto correspondente
+        document.getElementById("textoSlide").innerHTML = textos[slideIndex - 1];
+      }
+    </script>
+
+    <!-- TECNOLOGIA -->
+    <section class="w3-content w3-padding-64 w3-xxlarge" id="faq">
+      <h2 class="w3-text-cyan">❓ FAQ – Perguntas Frequentes</h2>
+      <hr style="width: 250px" class="w3-opacity" />
+
+      <ul>
+        <li id="text1" class="w3-padding-16 w3-large">
+          <h2>🔒 1. O que é cibersegurança?</h2>
+          <br />
+          Cibersegurança é o conjunto de práticas e tecnologias usadas para
+          proteger sistemas, dados e redes contra ataques, invasões e
+          vazamentos de informações. <br />
+          <br />
+          <h2>🛡️ 2. Por que minha empresa precisa de cibersegurança?</h2>
+          <br />
+          Empresas lidam com dados sensíveis todos os dias. Sem proteção, você
+          pode sofrer prejuízos financeiros, perda de clientes, ataques
+          hackers e até processos por vazamento de informações.<br />
+          <br />
+          <h2>📊 3. Quais serviços vocês oferecem?</h2>
+          <br />
+          Trabalhamos com proteção 24/7, testes de invasão (pentest),
+          segurança em nuvem, auditorias, consultoria LGPD, firewall, VPN,
+          treinamentos e muito mais.<br />
+          <br />
+          <h2>🕵️ 4. O que é um Pentest?</h2>
+          <br />
+          É um teste de invasão autorizado que simula ataques reais para
+          descobrir falhas de segurança antes que hackers as encontrem. <br />
+          <br />
+          <h2>☁️ 5. Vocês protegem ambientes em nuvem como AWS e Azure?</h2>
+          <br />
+          Sim! Configuramos, monitoramos e fortalecemos ambientes em nuvem,
+          garantindo segurança total para seus dados. <br />
+          <br />
+        </li>
+      </ul>
+    </section>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <!-- PARCERIA -->
+    <section class="w3-content w3-padding-64 w3-xxlarge" id="parceria">
+      <h2 class="w3-text-cyan">🤝 Parcerias</h2>
+      <hr style="width: 250px" class="w3-opacity" />
+
+      <ul>
+        <li id="text1" class="w3-padding-16 w3-xlarge">
+          Estabelecemos parcerias estratégicas com líderes globais de
+          tecnologia para entregar soluções seguras, inovadoras e sob medida
+          para cada cliente. Trabalhando ao lado de empresas como Amazon,
+          Microsoft e Palo Alto Networks, ampliamos nossa capacidade de
+          oferecer infraestrutura moderna, produtividade elevada e proteção
+          avançada.<br />
+          <br />
+
+          Essas alianças fortalecem nossos projetos e garantem que cada
+          solução esteja alinhada às melhores práticas e às tecnologias mais
+          atuais do mercado.
+        </li>
+      </ul>
+
+      <div class="w3-row-padding w3-padding-32">
+        <div class="w3-third">
+          <img src="img/Amazon.png" class="w3-image" />
+        </div>
+
+        <div class="w3-third">
+          <img src="img/Microsoft.png" class="w3-image" />
+        </div>
+
+        <div class="w3-third">
+          <img src="img/Pallo alto.png" class="w3-image" style="width: 70%" />
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="w3-content w3-padding-64 w3-xxlarge" id="contato">
+      <h2 class="w3-text-cyan">📞 Contato</h2>
+      <hr style="width: 250px" class="w3-opacity" />
+
+      <ul>
+        <li id="text2" class="w3-padding-16 w3-xlarge">
+          Entre em contato com nossa equipe: <br /><br />
+          ✉️ <strong>Email</strong>: allsafe@gmail.com <br />
+          📞 <strong>Telefone</strong>: (99) 9999-9999
+        </li>
+      </ul>
+
+      <form>
+        <p>
+          <input class="w3-input w3-padding-16" type="text" placeholder="Nome" required name="Nome" />
+        </p>
+
+        <p>
+          <input class="w3-input w3-padding-16" type="email" placeholder="Email" required name="Email" />
+        </p>
+
+        <p>
+          <input class="w3-input w3-padding-16" type="text" placeholder="Assunto" required name="Assunto" />
+        </p>
+
+        <p>
+          <textarea class="w3-input w3-padding-1" placeholder="Mensagem" required name="Mensagem"></textarea>
+        </p>
+
+        <p>
+          <button class="w3-button w3-light-grey" type="submit">
+            <i class="fa fa-paper-plane"></i> Enviar Mensagem
+          </button>
+        </p>
+      </form>
+    </section>
+  </div>
+
+<!--basicamente o rodapé-->
+  <footer class="w3-content w3-padding-64 w3-text-cyan w3-xlarge w3-center">
+
+    </a>
+    <a href="https://www.instagram.com/brunoazw14/" target="_blank">
+      <i class="fa-brands fa-instagram w3-hover-opacity"></i>
+    </a>
+    <a href="https://www.linkedin.com/in/bruno-anjos-santos/" target="_blank">
+      <i class="fa-brands fa-linkedin w3-hover-opacity"></i>
+    </a>
+
+    <p class="w3-medium">Powered by
+      <a href="https://github.com/brunoawz14" target="_blank" class="">Bruno</a>
+    </p>
+  </footer>
+</body>
 </html>
